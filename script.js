@@ -37,7 +37,7 @@ fetch('fetch.html')
   })
   .catch(error => console.error('Error loading navbar:', error));
 
-// 4.Inject Footer
+// 4. Inject Footer
 fetch('fetch.html')
   .then(response => response.text())
   .then(data => {
@@ -93,3 +93,27 @@ document.addEventListener("DOMContentLoaded", () => {
 
   type();
 });
+
+// 5. Fetching go up button
+fetch('fetch.html')
+  .then(response => response.text())
+  .then(data => {
+    // Turn the raw HTML string into a parseable DOM document
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(data, 'text/html');
+
+    // Extract only the specific element/div you want
+    const targetElement = doc.querySelector('#go_up_button');
+
+    if (!targetElement) {
+      console.error('Target element not found in the fetched file.');
+      return;
+    }
+
+// Inject the extracted go_up_button into the container (go_up_button_container)
+    const container = document.getElementById('go_up_button_container');
+    if (container) {
+      container.outerHTML = targetElement.outerHTML; // Use targetElement.outerHTML if you don't want to keep the wrapper tag
+    }
+  })
+  .catch(error => console.error('Error loading go up button:', error));
