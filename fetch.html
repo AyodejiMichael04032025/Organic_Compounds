@@ -1,10 +1,9 @@
 <nav class="navbar" id="navbar">
         <div class="navheader">
-            <img src="images/36380703-528e-4a08-96c5-280c4ebbf2aa-removebg-preview.png" width="50px"></img>
+            <img id="menu_overlay_logo" src="images/36380703-528e-4a08-96c5-280c4ebbf2aa-removebg-preview.png" width="50px"></img>
             <button id="menu_button">☰</button>
             <script src="menu_overlay.js" defer></script>
         </div>
-            
         <div class="navlinks">
             <a href="index.html">Home</a>
             <a href="#">Support</a>
@@ -20,56 +19,65 @@
                </div>
         </center>
         <div id="menu_overlay">
-          <aside><img src="images/logo.png" alt="logo" style="width: 30px; height: auto;"></aside>
-            <button id="close_button_for_menu_overlay" aria-label="">&times</button>
+          <aside><button id="close_button_for_menu_overlay" aria-label="">&times</button></aside><br>
             <div>
                 <a href="tutorbot.html">Chat With Tutorbot</a><br><hr>
+                <a href="#">Start Learning</a><hr>
                 <a href="#">Hydrocarbons</a><br><hr>
                 <a href="#">Esters</a><br><hr>
                 <a href="#">Aromatic Hydrocarbons</a>
             </div>
         </div>
 </nav>
+
+<button id="go_up_button" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+      <svg viewBox="0 0 100 100" width="40" height="40" xmlns="https://www.w3.org/2000/svg">
+          <line x1="50" y1="10" x2="50" y2="90" stroke="black" stroke-width="2" stroke-linecap="round" />
+          <line x1="25" y1="35" x2="50" y2="10" stroke="black" stroke-width="2" stroke-linecap="round" />
+          <line x1="75" y1="35" x2="50" y2="10" stroke="black" stroke-width="2" stroke-linecap="round" />
+      </svg>
+</button>
+
 <footer id="footer">
-    <!--
     <div class="footer_grid">
       <div class="footer_column">
         <p>What's new</p>
         <ul>
-          <li><a href="#">1</a></li>
-          <li><a href="#">1</a></li>
-          <li><a href="#">1</a></li>
+          <li><a href="#">Revised topics</a></li>
+          <li><a href="#">Cleaner class environment</a></li>
+          <li><a href="#">New navigation buttons</a></li>
         </ul>
       </div>
 
       <div class="footer_column">
-        <p>Our Products</p>
+        <p>Our Services</p>
         <ul>
-          <li><a href="#">1</a></li>
-          <li><a href="#">1</a></li>
-          <li><a href="#">1</a></li>
+          <li><a href="#">Free organic chemistry tutorials</a></li>
+          <li><a href="#">Effective study planner</a></li>
+          <li><a href="#">Free evaluation tests and exercices</a></li>
+          <li><a href="#">Efficient AI chatbot for effective learning</a></li>
         </ul>
       </div>
 
       <div class="footer_column">
         <p>Education</p>
         <ul>
-          <li><a href="#">1</a></li>
-          <li><a href="#">1</a></li>
-          <li><a href="#">1</a></li>
+          <li><a href="#">Organic chemistry tutorials</a></li>
+          <li><a href="#">Redox Equations</a></li>
+          <li><a href="#">Naming of Chemical Compounds</a></li>
         </ul>
       </div>
 
       <div class="footer_column">
         <p>Company</p>
         <ul>
-          <li><a href="#">1</a></li>
-          <li><a href="#">1</a></li>
-          <li><a href="#">1</a></li>
+          <li><a href="#">Management</a></li>
+          <li><a href="#">Vision</a></li>
+          <li><a href="#">Mission</a></li>
+          <li><a href="#">Funding</a></li>
         </ul>
       </div>
     </div>
-    -->
     <div class="footer_bottom">
         <span class="globe-icon">🌐<a href="#">English (United Kingdom)</a></span>
         <a href="#">Your Privacy Choices</a>
