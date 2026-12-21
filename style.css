@@ -2,25 +2,20 @@ style.css
 * {
     font-family: sans-serif;
     height: auto;
+    scroll-behavior: smooth;
 }
 body{
     background-color: white;
+    width: 100%;
     height: auto;
-}
-#navbar_container {
-    position: sticky;
-    top: 0;
-    left: 0;
-    width:100%;
-    z-index: 1000;
 }
 pre{
     white-space: pre-line;
     word-break: break-word;
 }
 .navbar{
-    position: sticky;
     width: 100%;
+    position: sticky;
     top: 0;
     left: 0;
     right: 0;
@@ -96,7 +91,6 @@ pre{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: none;
     box-sizing: border-box;
     width: 90%;
     display: flex;
@@ -200,15 +194,6 @@ pre{
     cursor: pointer;
     padding: 0;
 }
-#menu_overlay_logo {
-    align-self: flex-start;
-    font-size: 3 rem;
-    cursor: pointer;
-    color: #333;
-    line-height: 1;
-    background: none;
-    outline: none;
-}
 /** The Overlay Tab **/
 #menu_overlay {
     display: none !important;
@@ -219,6 +204,7 @@ pre{
     height: auto;
     background-color: #fff;
     backdrop-filter: blur(5px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
     z-index: 2000;
     box-sizing: border-box;
     padding: 2vw;
@@ -256,9 +242,9 @@ pre{
 .footer_grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(20vw, 1fr));
-  max-width: 1200px;
-  gap: 30px;
-  margin: 0 0 0;
+  width: 100%;
+  gap: 10px;
+  margin: 0;
 }
 
 .footer_column ul {
@@ -282,7 +268,6 @@ pre{
 }
 .footer_bottom {
   width: 100%;
-  margin: 0 auto;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -375,6 +360,7 @@ pre{
 }
 #tutorbot_chat_bar textarea::-webkit-scrollbar {
     display: none;
+    flex: 1;
 }
 
 #tutorbot_chat_bar button {
@@ -386,4 +372,20 @@ pre{
     cursor: pointer;
     width: auto;
     min-width: 0;
+}
+/** Page navigation buttons **/
+#go_up_button {
+    position: fixed;
+    bottom: 5vw;
+    right: 5vw;
+    box-sizing: border-box;
+    border-radius: 5vw;
+    border: 1px black;
+    background-color: rgb(91, 142, 253);
+    width:40px;
+    height: 40px;
+    z-index: 1000;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
 }
