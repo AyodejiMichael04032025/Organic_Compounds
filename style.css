@@ -89,10 +89,9 @@ pre{
 /** For Search Bar **/
 .search_container{
     display: flex;
-    align-items: center;
     justify-content: space-between;
     box-sizing: border-box;
-    width: 90%;
+    width: clamp(50%, 500px, 80vw);
     display: flex;
     align-items: center;
     gap: 8px;
@@ -351,7 +350,6 @@ pre{
     resize: none;
     outline: none;
     line-height: 1.0;
-    overflow-y: auto;
     border: 1px black;
     color: black;
     resize: none;
@@ -367,7 +365,7 @@ pre{
     font-size: 2rem;
     background: 0;
     border: none;
-    color: black;
+    color: currentColor;
     border-radius: 50%;
     cursor: pointer;
     width: auto;
